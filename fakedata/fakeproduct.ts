@@ -7,7 +7,7 @@ export const products: Product[] = [
     price: 20,
     category: "wearables",
     image: "/products/1.png",
-    description: "Simple cotton t-shirt",
+    description: "Simple watch",
     rating: { rate: 4.5, count: 120 },
   },
   {
@@ -16,7 +16,7 @@ export const products: Product[] = [
     price: 80,
     category: "mouse",
     image: "/products/2.png",
-    description: "Comfortable running shoes",
+    description: "Ergonomic mouse",
     rating: { rate: 4.8, count: 250 },
   },
     {
@@ -25,7 +25,7 @@ export const products: Product[] = [
     price: 20,
     category: "wearables",
     image: "/products/3.png",
-    description: "Simple cotton t-shirt",
+    description: "Deadly Laser",
     rating: { rate: 4.5, count: 120 },
   },
     {
@@ -34,7 +34,7 @@ export const products: Product[] = [
     price: 20,
     category: "laptop",
     image: "/products/4.png",
-    description: "Simple cotton t-shirt",
+    description: "Gaming & Coding",
     rating: { rate: 4.5, count: 120 },
   },
 ]

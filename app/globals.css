@@ -1,16 +1,12 @@
 @import "tailwindcss";
 
-/* :root {
-  --background: #ffffff;
-  --foreground: #171717;
-} */
-
 :root {
-  --primary: #0f52ba;
-  --secondary: #89cff0;
-  --bg: #f6f7f9;
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --secondary: #0f172a;
+  --bg: #ffffff;
+  --surface: #f8fafc;
 }
-
 
 @theme inline {
   --color-background: var(--background);
@@ -19,14 +15,53 @@
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-scroll {
+  animation: scroll 30s linear infinite;
+  width: max-content;
+}
+
+.animate-scroll:hover {
+  animation-play-state: paused;
 }
 
 body {
-  background: var(--background);
+  background: var(--bg);
+  color: var(--secondary);
   font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer utilities {
+  .animate-text-gradient {
+    background-image: linear-gradient(
+      to right, 
+      #ffffff 0%, 
+      #7dd3fc 30%, 
+      rgba(84, 124, 216, 0.797) 50%, 
+      #bae6fd 70%, 
+      #ffffff 100%
+    );
+    background-size: 200% auto;
+    color: transparent;
+    -webkit-background-clip: text;
+    background-clip: text;
+    animation: textShine 3s linear infinite;
+  }
+}
+
+@keyframes textShine {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: -200% 50%;
+  }
 }
